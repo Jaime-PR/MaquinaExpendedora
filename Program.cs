@@ -12,9 +12,9 @@ namespace MaquinaExpendedora
         {
             //Productos
             Producto producto1 = new Producto("Coca-Cola", 20, 100);
-            Producto producto2 = new Producto("Agua", 20, 100);
-            Producto producto3 = new Producto("Galletas", 20, 100);
-            Producto producto4 = new Producto("Papas", 20, 100);
+            Producto producto2 = new Producto("Agua", 12, 25);
+            Producto producto3 = new Producto("Galletas", 18, 20);
+            Producto producto4 = new Producto("Papas", 22, 40);
 
             //Ciclo
             int opcion = 0;
