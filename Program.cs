@@ -10,6 +10,18 @@ namespace MaquinaExpendedora
     {
         static void Main(string[] args)
         {
+            /*
+                ¿Por qué elegiste esos tipos de datos específicos para el precio y el inventario?
+                Para el precio, elegí el tipo de dato "float", ya que este permite manejar números decimales necesarios para
+                representar cantidades monetarias. Para el inventario, se eligió el tipo de dato "int", ya que este permite 
+                representar números enteros, ya que no es posible tener una parte de un producto.
+
+                ¿Cómo aplicaste el encapsulamiento para evitar que el menú principal altere el inventario de un producto directamente sin pasar por las reglas de validación?
+                El encapsulamiento esta declarado en los atributos de la calse como "private", lo cual implica que no se pueda modificar desde el menú principal, debe para por 
+                "Comprar" y "Agregar" los cuales realizan las validaciones.
+                     
+            */
+
             //Productos
             Producto producto1 = new Producto("Coca-Cola", 20, 100);
             Producto producto2 = new Producto("Agua", 12, 25);
